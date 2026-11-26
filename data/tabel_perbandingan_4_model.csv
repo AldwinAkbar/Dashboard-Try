@@ -1,0 +1,5 @@
+Model,Jumlah_Fitur,Silhouette (↑),Davies-Bouldin (↓),NMI (↑),ARI (↑),Topic_Coherence (↑)
+NER-GA + K-Means (Usulan),339,0.3504,1.7476,1.0,1.0,0.4475
+TF-IDF + K-Means,694,0.1059,2.8108,0.5042,0.4707,0.6251
+LSA + K-Means,28,0.1196,2.7389,0.6913,0.6933,0.5951
+BERTopic,694,0.0,0.0,0.0,0.0,0.0
